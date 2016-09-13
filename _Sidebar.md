@@ -1,1 +1,1 @@
-s
+JAATP's Wiki!
